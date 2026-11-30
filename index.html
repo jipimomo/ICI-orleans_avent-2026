@@ -6,6 +6,7 @@
 <title>Calendrier de l'Avent ICI Orléans</title>
 
 <style>
+
 body{
     margin:0;
     background:#0046cc;
@@ -14,7 +15,7 @@ body{
 
 .calendar-container{
     position:relative;
-    max-width:800px;
+    max-width:900px;
     margin:auto;
 }
 
@@ -23,123 +24,55 @@ body{
     display:block;
 }
 
-/* Cases cliquables */
-
 .case{
     position:absolute;
-    width:17.2%;
-    height:9.0%;
+    width:17%;
+    height:10%;
     cursor:pointer;
     transition:all .2s ease;
-    background:rgba(255,0,0,0.25);
+
+    /* MODE TEST - à supprimer lorsque tout est OK */
+    background:rgba(255,0,0,.25);
     border:2px solid yellow;
 }
 
-/* Ligne 1 */
-.case[data-day="1"]  { left:6.7%;  top:24.2%; }
-.case[data-day="2"]  { left:25.6%; top:24.2%; }
-.case[data-day="3"]  { left:44.5%; top:24.2%; }
-.case[data-day="4"]  { left:63.4%; top:24.2%; }
-.case[data-day="5"]  { left:82.3%; top:24.2%; }
-
-/* Ligne 2 */
-.case[data-day="6"]  { left:6.7%;  top:35.9%; }
-.case[data-day="7"]  { left:25.6%; top:35.9%; }
-.case[data-day="8"]  { left:44.5%; top:35.9%; }
-.case[data-day="9"]  { left:63.4%; top:35.9%; }
-.case[data-day="10"] { left:82.3%; top:35.9%; }
-
-/* Ligne 3 */
-.case[data-day="11"] { left:6.7%;  top:47.6%; }
-.case[data-day="12"] { left:25.6%; top:47.6%; }
-.case[data-day="13"] { left:44.5%; top:47.6%; }
-.case[data-day="14"] { left:63.4%; top:47.6%; }
-
-
+.case:hover{
+    transform:scale(1.05);
 }
 
-/* Dimensions */
-
-.case{
-    width:17%;
-    height:8.8%;
-}
-const gifts = {
-
-1: "Sapin Botanic",
-2: "Chèque cadeau commerces d'Orléans",
-3: "Robot nettoyeur de vitres Kärcher",
-4: "Sapin Botanic",
-5: "Chèque cadeau commerces d'Orléans",
-
-6: "Pass famille Cheverny",
-7: "Sapin Botanic",
-8: "Chèque cadeau commerces d'Orléans",
-9: "Chèque cadeau commerces d'Orléans",
-10: "Sapin Botanic",
-
-11: "Aspirateur balai",
-12: "Spectacle Luminiscence",
-13: "Airfryer",
-14: "Pass famille Cheverny",
-15: "Panier bien-être",
-
-16: "2 pass famille Cheverny",
-17: "Tablette tactile",
-18: "Machine à café",
-19: "Spectacle Luminiscence",
-20: "2 pass famille Cheverny",
-
-21: "Spectacle Luminiscence",
-22: "2 pass manège",
-23: "Spectacle Luminiscence",
-24: "Cookeo Moulinex"
-
-};
-    image.src = `images/${number}.jpg`;
-    document.getElementById("giftInfo").innerHTML =
-    "🎁 À gagner aujourd'hui :<br><br>" +
-    gifts[day];
 /* Ligne 1 */
-
-.case[data-day="1"]{left:6%;top:26%;}
-.case[data-day="2"]{left:25%;top:26%;}
-.case[data-day="3"]{left:44%;top:26%;}
-.case[data-day="4"]{left:63%;top:26%;}
-.case[data-day="5"]{left:82%;top:26%;}
+.case[data-day="1"]  { left:6.7%; top:27.2%; }
+.case[data-day="2"]  { left:24.7%; top:27.2%; }
+.case[data-day="3"]  { left:42.7%; top:27.2%; }
+.case[data-day="4"]  { left:60.7%; top:27.2%; }
+.case[data-day="5"]  { left:78.7%; top:27.2%; }
 
 /* Ligne 2 */
-
-.case[data-day="6"]{left:6%;top:38%;}
-.case[data-day="7"]{left:25%;top:38%;}
-.case[data-day="8"]{left:44%;top:38%;}
-.case[data-day="9"]{left:63%;top:38%;}
-.case[data-day="10"]{left:82%;top:38%;}
+.case[data-day="6"]  { left:6.7%; top:39.0%; }
+.case[data-day="7"]  { left:24.7%; top:39.0%; }
+.case[data-day="8"]  { left:42.7%; top:39.0%; }
+.case[data-day="9"]  { left:60.7%; top:39.0%; }
+.case[data-day="10"] { left:78.7%; top:39.0%; }
 
 /* Ligne 3 */
-
-.case[data-day="11"]{left:6%;top:50%;}
-.case[data-day="12"]{left:25%;top:50%;}
-.case[data-day="13"]{left:44%;top:50%;}
-.case[data-day="14"]{left:63%;top:50%;}
-.case[data-day="15"]{left:82%;top:50%;}
+.case[data-day="11"] { left:6.7%; top:50.8%; }
+.case[data-day="12"] { left:24.7%; top:50.8%; }
+.case[data-day="13"] { left:42.7%; top:50.8%; }
+.case[data-day="14"] { left:60.7%; top:50.8%; }
+.case[data-day="15"] { left:78.7%; top:50.8%; }
 
 /* Ligne 4 */
-
-.case[data-day="16"]{left:6%;top:62%;}
-.case[data-day="17"]{left:25%;top:62%;}
-.case[data-day="18"]{left:44%;top:62%;}
-.case[data-day="19"]{left:63%;top:62%;}
-.case[data-day="20"]{left:82%;top:62%;}
+.case[data-day="16"] { left:6.7%; top:62.6%; }
+.case[data-day="17"] { left:24.7%; top:62.6%; }
+.case[data-day="18"] { left:42.7%; top:62.6%; }
+.case[data-day="19"] { left:60.7%; top:62.6%; }
+.case[data-day="20"] { left:78.7%; top:62.6%; }
 
 /* Ligne 5 */
-
-.case[data-day="21"]{left:6%;top:74%;}
-.case[data-day="22"]{left:25%;top:74%;}
-.case[data-day="23"]{left:44%;top:74%;}
-.case[data-day="24"]{left:63%;top:74%;}
-
-/* Fenêtre popup */
+.case[data-day="21"] { left:6.7%; top:74.3%; }
+.case[data-day="22"] { left:24.7%; top:74.3%; }
+.case[data-day="23"] { left:42.7%; top:74.3%; }
+.case[data-day="24"] { left:60.7%; top:74.3%; }
 
 .modal{
     display:none;
@@ -151,12 +84,12 @@ const gifts = {
 
 .modal-content{
     background:#fff;
-    position:relative;
     width:90%;
     max-width:500px;
-    margin:30px auto;
-    border-radius:12px;
+    margin:20px auto;
+    border-radius:10px;
     overflow:hidden;
+    text-align:center;
 }
 
 .modal-content img{
@@ -166,171 +99,77 @@ const gifts = {
 
 #close{
     position:absolute;
+    right:20px;
     top:10px;
-    right:15px;
     font-size:40px;
-    color:#fff;
+    color:white;
     cursor:pointer;
-    z-index:10;
 }
-    
+
 .gift-info{
     padding:20px;
-    font-size:20px;
-    text-align:center;
+    font-size:22px;
     font-weight:bold;
     color:#0046cc;
 }
+
 #playBtn{
-    display:block;
+    display:inline-block;
     margin:20px;
-    padding:16px;
-    background:#0046cc;
-    color:#fff;
+    padding:15px 30px;
     text-decoration:none;
     border-radius:8px;
-    text-align:center;
+    background:#0046cc;
+    color:white;
     font-weight:bold;
 }
 
 #playBtn:hover{
-    background:#0038a6;
+    background:#0037a6;
 }
 
 .locked{
     cursor:not-allowed;
 }
-</style>
 
+</style>
 </head>
 
 <body>
 
 <div class="calendar-container">
 
-    <img src="images/calendrier.jpg"
-         class="calendar-image"
-         alt="Calendrier de l'Avent">
+<img src="images/calendrier.jpg"
+     class="calendar-image"
+     alt="Calendrier de l'Avent">
 
-    <!-- Cases -->
+<div class="case" data-day="1"></div>
+<div class="case" data-day="2"></div>
+<div class="case" data-day="3"></div>
+<div class="case" data-day="4"></div>
+<div class="case" data-day="5"></div>
 
-    <div class="case" data-day="1"></div>
-    <div class="case" data-day="2"></div>
-    <div class="case" data-day="3"></div>
-    <div class="case" data-day="4"></div>
-    <div class="case" data-day="5"></div>
+<div class="case" data-day="6"></div>
+<div class="case" data-day="7"></div>
+<div class="case" data-day="8"></div>
+<div class="case" data-day="9"></div>
+<div class="case" data-day="10"></div>
 
-    <div class="case" data-day="6"></div>
-    <div class="case" data-day="7"></div>
-    <div class="case" data-day="8"></div>
-    <div class="case" data-day="9"></div>
-    <div class="case" data-day="10"></div>
+<div class="case" data-day="11"></div>
+<div class="case" data-day="12"></div>
+<div class="case" data-day="13"></div>
+<div class="case" data-day="14"></div>
+<div class="case" data-day="15"></div>
 
-    <div class="case" data-day="11"></div>
-    <div class="case" data-day="12"></div>
-    <div class="case" data-day="13"></div>
-    <div class="case" data-day="14"></div>
-    <div class="case" data-day="15"></div>
+<div class="case" data-day="16"></div>
+<div class="case" data-day="17"></div>
+<div class="case" data-day="18"></div>
+<div class="case" data-day="19"></div>
+<div class="case" data-day="20"></div>
 
-    <div class="case" data-day="16"></div>
-    <div class="case" data-day="17"></div>
-    <div class="case" data-day="18"></div>
-    <div class="case" data-day="19"></div>
-    <div class="case" data-day="20"></div>
+<div class="case" data-day="21"></div>
+<div class="case" data-day="22"></div>
+<div class="case" data-day="23"></div>
+<div class="case" data-day="24"></div>
 
-    <div class="case" data-day="21"></div>
-    <div class="case" data-day="22"></div>
-    <div class="case" data-day="23"></div>
-    <div class="case" data-day="24"></div>
-
-</div>
-
-<div id="modal" class="modal">
-
-    <span id="close">&times;</span>
-
-    <div class="modal-content">
-
-        <img id="dayImage" src="" alt="Visuel du jour">
-        <div id="giftInfo" class="gift-info"></div>
-
-        <a id="playBtn"
-           href="https://MON-LIEN-QUALIFIO"
-           target="_blank">
-           Je participe
-        </a>
-
-    </div>
-
-</div>
-
-<script>
-
-const today = new Date();
-
-const currentDay =
-(
-    today.getMonth() === 11
-)
-? today.getDate()
-: 0;
-
-const boxes = document.querySelectorAll('.case');
-const modal = document.getElementById('modal');
-const image = document.getElementById('dayImage');
-const closeBtn = document.getElementById('close');
-
-boxes.forEach(box => {
-
-    const day = parseInt(box.dataset.day);
-
-    if(day > currentDay){
-
-        box.classList.add("locked");
-
-        box.addEventListener('click', () => {
-
-            alert(
-                "Cette case n'est pas encore accessible."
-            );
-
-        });
-
-    }else{
-
-        box.addEventListener('click', () => {
-
-            const number =
-                String(day).padStart(2,'0');
-
-            image.src =
-                `images/${number}.jpg`;
-
-            modal.style.display = 'block';
-
-        });
-
-    }
-
-});
-
-closeBtn.addEventListener('click', () => {
-
-    modal.style.display = 'none';
-
-});
-
-window.addEventListener('click', (e) => {
-
-    if(e.target === modal){
-
-        modal.style.display = 'none';
-
-    }
-
-});
-
-</script>
-
-</body>
-</html>
+</div
