@@ -46,19 +46,58 @@ body{
 }
 
 /* CASES */
-
+    
 .case{
+    position:absolute;
+
+    width:17.4%;
+    height:9.75%;
+
     cursor:pointer;
 
     background:rgba(255,0,0,.35);
     border:2px solid yellow;
 
-    transition:all .2s ease;
+    transition:.2s;
 }
 
 .case:hover{
-    transform:scale(1.05);
+    transform:scale(1.03);
 }
+/* Ligne 1 */
+.case[data-day="1"] { left:6.5%; top:22.8%; }
+.case[data-day="2"] { left:27.3%; top:22.8%; }
+.case[data-day="3"] { left:48.1%; top:22.8%; }
+.case[data-day="4"] { left:68.9%; top:22.8%; }
+.case[data-day="5"] { left:89.7%; top:22.8%; }
+
+/* Ligne 2 */
+.case[data-day="6"]  { left:6.5%; top:34.5%; }
+.case[data-day="7"]  { left:27.3%; top:34.5%; }
+.case[data-day="8"]  { left:48.1%; top:34.5%; }
+.case[data-day="9"]  { left:68.9%; top:34.5%; }
+.case[data-day="10"] { left:89.7%; top:34.5%; }
+
+/* Ligne 3 */
+.case[data-day="11"] { left:6.5%; top:46.3%; }
+.case[data-day="12"] { left:27.3%; top:46.3%; }
+.case[data-day="13"] { left:48.1%; top:46.3%; }
+.case[data-day="14"] { left:68.9%; top:46.3%; }
+.case[data-day="15"] { left:89.7%; top:46.3%; }
+
+/* Ligne 4 */
+.case[data-day="16"] { left:6.5%; top:58.1%; }
+.case[data-day="17"] { left:27.3%; top:58.1%; }
+.case[data-day="18"] { left:48.1%; top:58.1%; }
+.case[data-day="19"] { left:68.9%; top:58.1%; }
+.case[data-day="20"] { left:89.7%; top:58.1%; }
+
+/* Ligne 5 */
+.case[data-day="21"] { left:6.5%; top:69.9%; }
+.case[data-day="22"] { left:27.3%; top:69.9%; }
+.case[data-day="23"] { left:48.1%; top:69.9%; }
+.case[data-day="24"] { left:68.9%; top:69.9%; }
+
 
 /* POPUP */
 
