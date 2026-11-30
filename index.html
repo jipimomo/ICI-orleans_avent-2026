@@ -24,22 +24,23 @@ body{
     width:100%;
     display:block;
 }
-.calendar-grid{
-    position:absolute;
-    top:24.8%;
-    left:6.3%;
-    width:87%;
-    height:53%;
-    display:grid;
-    grid-template-columns:repeat(5,1fr);
-    gap:12px;
+
+    .calendar-grid{
+  position:absolute;
+  left:6.3%;
+  top:17.8%;
+  width:87%;
+  height:57%;
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:10px;
 }
+    
 .case{
     position:absolute;
-    width:14.2%;
-    height:6.9%;
+    width:15%;
+    height:8.8%;
     cursor:pointer;
-    transition:all .2s ease;
 
     background:rgba(255,0,0,.25);
     border:2px solid yellow;
@@ -50,38 +51,38 @@ body{
 }
 
 /* Ligne 1 */
-.case[data-day="1"]  { left:6.3%; top:24.8%; }
-.case[data-day="2"]  { left:24.3%; top:24.8%; }
-.case[data-day="3"]  { left:42.2%; top:24.8%; }
-.case[data-day="4"]  { left:60.2%; top:24.8%; }
-.case[data-day="5"]  { left:78.1%; top:24.8%; }
+.case[data-day="1"]  { left:6.3%; top:17.8%; }
+.case[data-day="2"]  { left:24.4%; top:17.8%; }
+.case[data-day="3"]  { left:42.5%; top:17.8%; }
+.case[data-day="4"]  { left:60.6%; top:17.8%; }
+.case[data-day="5"]  { left:78.7%; top:17.8%; }
 
 /* Ligne 2 */
-.case[data-day="6"]  { left:6.3%; top:36.0%; }
-.case[data-day="7"]  { left:24.3%; top:36.0%; }
-.case[data-day="8"]  { left:42.2%; top:36.0%; }
-.case[data-day="9"]  { left:60.2%; top:36.0%; }
-.case[data-day="10"] { left:78.1%; top:36.0%; }
+.case[data-day="6"]  { left:6.3%; top:29.7%; }
+.case[data-day="7"]  { left:24.4%; top:29.7%; }
+.case[data-day="8"]  { left:42.5%; top:29.7%; }
+.case[data-day="9"]  { left:60.6%; top:29.7%; }
+.case[data-day="10"] { left:78.7%; top:29.7%; }
 
 /* Ligne 3 */
-.case[data-day="11"] { left:6.3%; top:47.2%; }
-.case[data-day="12"] { left:24.3%; top:47.2%; }
-.case[data-day="13"] { left:42.2%; top:47.2%; }
-.case[data-day="14"] { left:60.2%; top:47.2%; }
-.case[data-day="15"] { left:78.1%; top:47.2%; }
+.case[data-day="11"] { left:6.3%; top:41.7%; }
+.case[data-day="12"] { left:24.4%; top:41.7%; }
+.case[data-day="13"] { left:42.5%; top:41.7%; }
+.case[data-day="14"] { left:60.6%; top:41.7%; }
+.case[data-day="15"] { left:78.7%; top:41.7%; }
 
 /* Ligne 4 */
-.case[data-day="16"] { left:6.3%; top:58.4%; }
-.case[data-day="17"] { left:24.3%; top:58.4%; }
-.case[data-day="18"] { left:42.2%; top:58.4%; }
-.case[data-day="19"] { left:60.2%; top:58.4%; }
-.case[data-day="20"] { left:78.1%; top:58.4%; }
+.case[data-day="16"] { left:6.3%; top:53.6%; }
+.case[data-day="17"] { left:24.4%; top:53.6%; }
+.case[data-day="18"] { left:42.5%; top:53.6%; }
+.case[data-day="19"] { left:60.6%; top:53.6%; }
+.case[data-day="20"] { left:78.7%; top:53.6%; }
 
 /* Ligne 5 */
-.case[data-day="21"] { left:6.3%; top:69.7%; }
-.case[data-day="22"] { left:24.3%; top:69.7%; }
-.case[data-day="23"] { left:42.2%; top:69.7%; }
-.case[data-day="24"] { left:60.2%; top:69.7%; }
+.case[data-day="21"] { left:6.3%; top:65.5%; }
+.case[data-day="22"] { left:24.4%; top:65.5%; }
+.case[data-day="23"] { left:42.5%; top:65.5%; }
+.case[data-day="24"] { left:60.6%; top:65.5%; }
 
 .modal{
     display:none;
