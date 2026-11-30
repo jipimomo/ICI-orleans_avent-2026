@@ -27,13 +27,33 @@ body{
 
 .case{
     position:absolute;
+    width:17.2%;
+    height:9.0%;
     cursor:pointer;
     transition:all .2s ease;
-    border-radius:4px;
 }
 
-.case:hover{
-    background:rgba(255,255,255,.20);
+/* Ligne 1 */
+.case[data-day="1"]  { left:6.7%;  top:24.2%; }
+.case[data-day="2"]  { left:25.6%; top:24.2%; }
+.case[data-day="3"]  { left:44.5%; top:24.2%; }
+.case[data-day="4"]  { left:63.4%; top:24.2%; }
+.case[data-day="5"]  { left:82.3%; top:24.2%; }
+
+/* Ligne 2 */
+.case[data-day="6"]  { left:6.7%;  top:35.9%; }
+.case[data-day="7"]  { left:25.6%; top:35.9%; }
+.case[data-day="8"]  { left:44.5%; top:35.9%; }
+.case[data-day="9"]  { left:63.4%; top:35.9%; }
+.case[data-day="10"] { left:82.3%; top:35.9%; }
+
+/* Ligne 3 */
+.case[data-day="11"] { left:6.7%;  top:47.6%; }
+.case[data-day="12"] { left:25.6%; top:47.6%; }
+.case[data-day="13"] { left:44.5%; top:47.6%; }
+.case[data-day="14"] { left:63.4%; top:47.6%; }
+
+
 }
 
 /* Dimensions */
