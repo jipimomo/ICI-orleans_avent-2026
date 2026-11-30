@@ -37,8 +37,11 @@ body{
     width:16.48%;   /* 178 / 1080 */
     height:9.27%;   /* 178 / 1920 */
 
+     cursor:pointer;
+
     background:rgba(255,0,0,.35);
     border:2px solid yellow;
+   
 }
 
 .case:hover{
@@ -238,28 +241,8 @@ const gifts = {
 
 // GÉNÉRATION AUTOMATIQUE DES CASES
 
-const grid =
-document.getElementById('calendarGrid');
 
-for(let day = 1; day <= 24; day++){
 
-    const box =
-    document.createElement('div');
-
-    box.className = 'case';
-    box.dataset.day = day;
-
-    grid.appendChild(box);
-}
-
-// case invisible pour compléter la grille
-
-const emptyCell =
-document.createElement('div');
-
-emptyCell.style.visibility = 'hidden';
-
-grid.appendChild(emptyCell);
 
 const today = new Date();
 
