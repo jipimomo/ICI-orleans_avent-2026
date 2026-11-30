@@ -1,1 +1,299 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendrier de l'Avent ICI Orléans</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#0046cc;
+    font-family:Arial,sans-serif;
+}
+
+.calendar-container{
+    position:relative;
+    width:100%;
+    max-width:896px;
+    margin:0 auto;
+}
+
+.calendar-image{
+    width:100%;
+    display:block;
+}
+
+/* ZONE DE LA GRILLE */
+
+.calendar-grid{
+    position:absolute;
+
+    left:6.3%;
+    top:17.3%;
+
+    width:83%;
+    height:58%;
+
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    grid-template-rows:repeat(5,1fr);
+
+    gap:12px;
+}
+
+/* CASES */
+
+.case{
+    cursor:pointer;
+
+    background:rgba(255,0,0,.35);
+    border:2px solid yellow;
+
+    transition:all .2s ease;
+}
+
+.case:hover{
+    transform:scale(1.05);
+}
+
+/* POPUP */
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.85);
+    z-index:9999;
+}
+
+.modal-content{
+    background:#fff;
+    width:90%;
+    max-width:500px;
+    margin:30px auto;
+    border-radius:10px;
+    overflow:hidden;
+    text-align:center;
+}
+
+.modal-content img{
+    width:100%;
+    display:block;
+}
+
+#close{
+    position:absolute;
+    right:20px;
+    top:10px;
+    font-size:40px;
+    color:#fff;
+    cursor:pointer;
+    z-index:99999;
+}
+
+.gift-info{
+    padding:20px;
+    font-size:22px;
+    font-weight:bold;
+    color:#0046cc;
+}
+
+#playBtn{
+    display:inline-block;
+    margin:20px;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:8px;
+    background:#0046cc;
+    color:white;
+    font-weight:bold;
+}
+
+#playBtn:hover{
+    background:#0037a6;
+}
+
+.locked{
+    cursor:not-allowed;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="calendar-container">
+
+<img src="images/calendrier.jpg"
+     class="calendar-image"
+     alt="Calendrier de l'Avent">
+
+<div class="calendar-grid" id="calendarGrid"></div>
+
+</div>
+
+<div id="modal" class="modal">
+
+<span id="close">&times;</span>
+
+<div class="modal-content">
+
+<img id="dayImage" src="" alt="Dotation">
+
+<div id="giftInfo" class="gift-info"></div>
+
+<a id="playBtn"
+   href="https://MON-LIEN-QUALIFIO"
+   target="_blank">
+   Je participe
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+// DOTATIONS
+
+const gifts = {
+
+1:"Sapin Botanic",
+2:"Chèque cadeau commerces d'Orléans",
+3:"Robot nettoyeur de vitres Kärcher",
+4:"Sapin Botanic",
+5:"Chèque cadeau commerces d'Orléans",
+
+6:"Pass famille Cheverny",
+7:"Sapin Botanic",
+8:"Chèque cadeau commerces d'Orléans",
+9:"Chèque cadeau commerces d'Orléans",
+10:"Sapin Botanic",
+
+11:"Aspirateur balai",
+12:"Spectacle Luminiscence",
+13:"Airfryer",
+14:"Pass famille Cheverny",
+15:"Panier bien-être",
+
+16:"2 pass famille Cheverny",
+17:"Tablette tactile",
+18:"Machine à café",
+19:"Spectacle Luminiscence",
+20:"2 pass famille Cheverny",
+
+21:"Spectacle Luminiscence",
+22:"2 pass manège",
+23:"Spectacle Luminiscence",
+24:"Cookeo Moulinex"
+
+};
+
+// GÉNÉRATION AUTOMATIQUE DES CASES
+
+const grid =
+document.getElementById('calendarGrid');
+
+for(let day = 1; day <= 24; day++){
+
+    const box =
+    document.createElement('div');
+
+    box.className = 'case';
+    box.dataset.day = day;
+
+    grid.appendChild(box);
+}
+
+// case invisible pour compléter la grille
+
+const emptyCell =
+document.createElement('div');
+
+emptyCell.style.visibility = 'hidden';
+
+grid.appendChild(emptyCell);
+
+const today = new Date();
+
+const currentDay =
+(today.getMonth() === 11)
+? today.getDate()
+: 0;
+
+const boxes =
+document.querySelectorAll('.case');
+
+const modal =
+document.getElementById('modal');
+
+const image =
+document.getElementById('dayImage');
+
+const closeBtn =
+document.getElementById('close');
+
+boxes.forEach(box => {
+
+    const day =
+    parseInt(box.dataset.day);
+
+    if(day > currentDay){
+
+        box.classList.add('locked');
+
+        box.addEventListener('click', () => {
+
+            alert(
+                "Cette case n'est pas encore accessible."
+            );
+
+        });
+
+    }else{
+
+        box.addEventListener('click', () => {
+
+            const number =
+            String(day).padStart(2,'0');
+
+            image.src =
+            `images/${number}.jpg`;
+
+            document.getElementById('giftInfo').innerHTML =
+            "🎁 À gagner aujourd'hui :<br><br><strong>" +
+            gifts[day] +
+            "</strong>";
+
+            modal.style.display='block';
+
+        });
+
+    }
+
+});
+
+closeBtn.addEventListener('click', () => {
+
+    modal.style.display='none';
+
+});
+
+window.addEventListener('click', (e) => {
+
+    if(e.target === modal){
+
+        modal.style.display='none';
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
