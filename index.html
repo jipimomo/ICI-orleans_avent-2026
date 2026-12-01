@@ -204,30 +204,36 @@ body{
 // DOTATIONS
 
 const gifts = {
+
 1:"Sapin Botanic",
 2:"Chèque cadeau commerces d'Orléans",
-3:"Robot nettoyeur de vitres Kärcher",
+3:"Robot nettoyeur de vitres n°1",
 4:"Sapin Botanic",
 5:"Chèque cadeau commerces d'Orléans",
+
 6:"Pass famille Cheverny",
 7:"Sapin Botanic",
 8:"Chèque cadeau commerces d'Orléans",
-9:"Chèque cadeau commerces d'Orléans",
+9:"4 tickets Sapin Merveilleux",
 10:"Sapin Botanic",
-11:"Aspirateur balai",
+
+11:"Aspirateur balai n°1",
 12:"Spectacle Luminiscence",
 13:"Airfryer",
 14:"Pass famille Cheverny",
 15:"Panier bien-être",
+
 16:"2 Pass famille Cheverny",
-17:"Tablette tactile",
-18:"Machine à café",
+17:"Tablette tactile n°1",
+18:"Panier bien-être",
 19:"Spectacle Luminiscence",
 20:"2 Pass famille Cheverny",
+
 21:"Spectacle Luminiscence",
-22:"2 Pass manège",
-23:"Spectacle Luminiscence",
-24:"Cookeo Moulinex"
+22:"4 tickets Grande Roue",
+23:"Chocolats Sébastien Papion",
+24:"TV 100 cm n°1"
+
 };
 
 const qualifioLinks = {
@@ -306,8 +312,9 @@ boxes.forEach(box => {
             image.src =
             `images/${number}.jpg`;
 
-           document.getElementById('giftInfo').innerHTML =
-"🎁 À gagner aujourd'hui :<br><br><strong>" +
+   document.getElementById('giftInfo').innerHTML =
+"<strong>Case du " + day + " décembre</strong><br><br>" +
+"🎁 À gagner :<br><strong>" +
 gifts[day] +
 "</strong>";
 
